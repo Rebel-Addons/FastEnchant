@@ -1,0 +1,7 @@
+## Interface: 30300
+## Title: FastEnchant
+## Notes: Automatically accepts replace enchant popups and adds a one-click Auto Enchant button.
+## Author: Rebel Addons
+## Version: 1.0
+
+FastEnchant.lua
