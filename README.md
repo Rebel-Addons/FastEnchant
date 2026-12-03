@@ -1,8 +1,5 @@
 # ✨ FastEnchant
 
-![WoW Version](https://shields.io)
-![Version](https://shields.io)
-![License](https://shields.io)
 
 Speeds up leveling **Enchanting** by automatically accepting enchant overwrite popups and adding a one-click **Auto Enchant** button.
 
