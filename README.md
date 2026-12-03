@@ -1,42 +1,37 @@
-\# FastEnchant (WoW 3.3.5a)
+# ✨ FastEnchant
 
+![WoW Version](https://shields.io)
+![Version](https://shields.io)
+![License](https://shields.io)
 
+Speeds up leveling **Enchanting** by automatically accepting enchant overwrite popups and adding a one-click **Auto Enchant** button.
 
-Speeds up leveling Enchanting by automatically accepting enchant overwrite popups and adding a one-click \*\*Auto Enchant\*\* button.
+---
 
+## ⚡ Features
 
+* **Auto-Accept Overwrites:** Silently clicks "Yes" and hides the *"Do you want to replace this enchant?"* popup.
+* **Smart Auto Enchant Button:** Adds an **Auto Enchant** button to the left of Blizzard's **Enchant** button that detects the gear slot from your selected recipe and applies it straight to your equipped item.
 
-\## Installation
+---
 
+## 🎮 How to Use
 
+| Button | When to Use |
+| :--- | :--- |
+| **Auto Enchant** *(Left)* | Leveling on your **own equipped gear** (Bracers, Boots, Gloves, Cloak, Chest, Main-Hand Weapon, or Shield). |
+| **Enchant** *(Right / Blizzard)* | Enchanting **other players' gear**, **Vellums**, **bag items**, **Off-Hand weapons**, **Rings**, or crafting **Rods/Wands/Oils**. |
 
-1\. Place the `FastEnchant` folder inside `Interface/AddOns/`.
+---
 
-2\. Restart WoW and confirm \*\*FastEnchant\*\* is enabled in the character select \*\*AddOns\*\* list.
+## 📦 Installation
 
-
-
-\## How to Use
-
-
-
-\### Use \*\*Auto Enchant\*\* (Left Button) when:
-
-\- Leveling on your \*\*own equipped gear\*\* (Bracers, Boots, Gloves, Cloak, Chest, Main-Hand Weapon, or Shield).
-
-\- Select the recipe and click \*\*Auto Enchant\*\*—it targets the matching equipped slot and accepts the overwrite prompt automatically.
-
-
-
-\### Use Blizzard's \*\*Enchant\*\* (Right Button) when:
-
-\- Enchanting \*\*another player's gear\*\* in a trade window.
-
-\- Applying enchants to \*\*Vellums\*\* or \*\*unequipped bag items\*\*.
-
-\- Enchanting \*\*Off-Hand weapons\*\* or \*\*Rings\*\*.
-
-\- Crafting \*\*Rods, Wands, or Oils\*\*.
+1. Download the repository and extract the **`FastEnchant`** folder.
+2. Move **`FastEnchant`** into your WoW directory:
+   ```text
+   World of Warcraft/Interface/AddOns/FastEnchant
+   ```
+3. Restart WoW and verify **FastEnchant** is enabled in the character select **AddOns** list.
 
 
 
